@@ -69,7 +69,7 @@ Before starting :checkered_flag:, you need to have [Git](https://git-scm.com) an
 Access the TMDB website, create an account and request an API key
 
 # Clone this project
-$ git clone https://github.com/Lucas Ferreira/cinema-next
+$ git clone https://github.com/LucasFerreira/cinema-next
 
 # Access
 $ cd cinema-next
@@ -96,7 +96,7 @@ $ yarn start
 This project is under license from MIT. For more details, see the [LICENSE](LICENSE.md) file.
 
 
-Made with :heart: by <a href="https://github.com/Lucas Ferreira" target="_blank">Lucas Ferreira</a>
+Made with :heart: by <a href="https://github.com/LucasFerreiraProgramador" target="_blank">Lucas Ferreira</a>
 
 &#xa0;
 
